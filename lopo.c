@@ -12,6 +12,7 @@ static int vvt(lua_State *L) {
     lua_pushstring(L, version);
     return 1;
 }
+
 static int wait(lua_State *L) {
     int n;
     if (lua_isnumber(L, -1) == 0 && lua_isstring(L, -1) == 1 )
