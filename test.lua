@@ -1,4 +1,9 @@
 local lopo = require("lopo")
 
-lopo.say("asecsaecascesa")
-print(lopo.foo(1))
+io.write(string.format("this is not tuff version %s",tostring(lopo.version())))
+lopo.wait(4)
+print(4)
+lopo.wait()
+print(0 .. " sec but still waits")
+lopo.test()
+print(lopo.version())
